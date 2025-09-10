@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navbar {
+  height: 20vh;
+  width: 100vw;
+  display: flex;
+}
+#logo {
+  height: 60px;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+ul {
+  position: relative;
+  left: 480px;
+  margin-top: 35px;
+}
+.nav > ul > li {
+  display: inline;
+  text-decoration: none;
+  list-style-type: none;
+  margin-right: 50px;
+  font-size: 15px;
+  margin-top: 30px;
+}
+a {
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.translation img {
+  height: 25px;
+}
+.main {
+  margin-top: 40px;
+  height: 52vh;
+  width: 80vw;
+  margin-left: 10%;
+  text-align: center;
+}
+.heading {
+  font-size: 45px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading > p > img {
+  top: 5px;
+  position: relative;
+}
+.main > p {
+  font-size: 22px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(78, 75, 75);
+}
+.big-btn {
+  height: 50px;
+  width: 300px;
+  text-transform: uppercase;
+  font-size: 14px;
+  background-color: #00b6d1;
+  font-weight: bolder;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 0px;
+  border-radius: 7px;
+}
+.big-box {
+  height: 808px;
+  width: 950px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 12%;
+}
+.box {
+  height: 150px;
+  width: 275px;
+  margin-top: 25px;
+  margin-left: 25px;
+  background-color: #f9f9f9;
+}
+.small-heading {
+  height: 60px;
+  width: 950px;
+  margin-left: 10%;
+}
+.small-heading > img {
+  height: 60px;
+  display: inline;
+}
+.text-inner {
+  font-size: 24px;
+  position: relative;
+  display: inline-flex;
+  bottom: 20px;
+  font-weight: 500;
+  left: 15px;
+}
+.text-inner > small {
+  top: 14px;
+  position: relative;
+  font-size: 15px;
+}
+.text-inner > h3 {
+  font-weight: 500;
+}
+.box > p {
+  position: relative;
+  top: 10px;
+  font-size: 21px;
+  text-align: center;
+  font-weight: 700;
+}
+.box > pre {
+  text-align: center;
+  font-size: 10px;
+}
+.box > .small-btn1 {
+  color: white;
+  background-color: #00b6d1;
+  margin: 18px;
+  height: 29px;
+  border-radius: 7px;
+  border: 0px;
+  font-size: 10px;
+  padding: 7px;
+}
+.box > .small-btn2 {
+  color: white;
+  background-color: #5cb85c;
+  margin: 18px;
+  height: 29px;
+  border-radius: 7px;
+  border: 0px;
+  font-size: 10px;
+  padding: 7px;
+}
+.blc-scr {
+  height: 110vh;
+  width: 100vw;
+  padding: 60px 50px 60px 50px;
+  background-color: rgba(0, 0, 0, 0.874);
+}
+.side-content {
+  height: 217px;
+  width: 400px;
+  text-align: center;
+  display: inline-block;
+  margin-left: 110px;
+  color: white;
+  line-height: 1.5em;
+}
+.side-content > h3 {
+  margin: 20px 10px 0px 0px;
+}
+.subscribe {
+  height: 217px;
+  width: 350px;
+  border-radius: 7px;
+  display: inline-block;
+  margin-left: 150px;
+  background-color: white;
+}
+.subscribe > h2 {
+  color: #00b6d1;
+  text-align: center;
+  margin: 20px;
+}
+.subscribe > p {
+  text-align: center;
+}
+.subscribe > button {
+  display: block;
+  text-align: center;
+}
+.mail,
+.signup-button {
+  height: 45px;
+  width: 300px;
+  margin-left: 25px;
+  border-radius: 7px;
+}
+.mail {
+  text-align: center;
+  border: 2px solid grey;
+}
+.signup-button {
+  background-color: #00b6d1;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 20px;
+  cursor: pointer;
+  border: 2px transparent;
+}
+.info {
+  color: white;
+  height: 180px;
+  width: 929px;
+  margin-left: 108px;
+  line-height: 1.5em;
+}
+button:hover {
+  cursor: pointer;
+}
